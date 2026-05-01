@@ -1,0 +1,60 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_meta
+
+# pyenv / pipenv
+.python-version
+Pipfile.lock
+
+# PyTorch / model artifacts
+*.pt
+*.pth
+*.onnx
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# Datasets (data lives outside the repo)
+data/
+datasets/
+*.csv.gz
+*.zip
+*.tar.gz
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
+tmp/
+.cache/
