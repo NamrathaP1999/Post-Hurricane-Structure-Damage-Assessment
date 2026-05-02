@@ -20,4 +20,4 @@ jupyter>=1.1.1
 ipykernel>=6.25.0
 
 # Web app
-streamlit>=1.40.0
+streamlit>=1.57.0
