@@ -12,7 +12,7 @@ opencv-python>=4.8.0
 pandas>=3.0.2
 
 # Visualization
-matplotlib>=3.7.0
+matplotlib>=3.10.9
 seaborn>=0.13.2
 
 # Notebooks
